@@ -1,0 +1,30 @@
+# Object: uniform/<category>/<variant>, irregular/<category>/<variant>, dynamic/<name>.
+object: uniform/coffee_box/base6
+destination: static  # static, multiple, dynamic
+scene: 8-8
+output_dir: datasets/collection
+num_episodes: 10
+max_attempts: 5
+seed: 712
+# Grasp proposals are separate from collision-checked pickup motion.
+grasp_source: graspgenx
+motion_source: curobo
+# With throw banks disabled, throws are optimized by ThrowOptimizer (SLSQP).
+throw_bank_mode: "off"
+grasp_bank_mode: "off"
+use_preparation: false
+use_collision_constraint: false
+correction_method: proportional
+randomize_conditions: false
+action_hz: 10.0
+lerobot_hz: 10
+capture_profile: training
+export_lerobot: true
+release_delay: 0.05
+lift_height: 0.2
+timing_weight: 0.0
+arrival_ratio: 0.0
+# Multiple mode uses this pool for its two stationary destination containers.
+target_pool:
+  - target_object/042_wooden_box/base0
+  - target_object/062_plasticbox/base10

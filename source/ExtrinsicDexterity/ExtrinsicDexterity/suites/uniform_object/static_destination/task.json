@@ -1,0 +1,9 @@
+{
+  "name": "uniform_object/static_destination",
+  "object_family": "uniform_object",
+  "destination_type": "static_destination",
+  "registration_module": "uniform_object.static_destination.throw_object_robocasa.throw_object_robocasa_env_cfg",
+  "destination_count": 1,
+  "moving_target": false,
+  "object_selection": "uniform (rigid) catalog assets"
+}

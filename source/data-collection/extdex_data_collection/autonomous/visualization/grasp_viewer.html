@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Throwing · Grasp inspection</title>
+<style>
+body{margin:0;background:#f8fafc;color:#172033;font:15px system-ui,sans-serif}
+header{padding:20px 24px 8px}h1{font-size:22px;margin:0 0 12px}
+.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+select,button{font:inherit;padding:8px;border:1px solid #cbd5e1;border-radius:6px;background:white}
+#status{line-height:1.5;max-width:1100px;margin:12px 0 6px} .hint{font-size:13px;color:#475569}
+#plot{height:76vh;min-height:480px}.green{color:#15803d}.blue{color:#0284c7}
+</style>
+<script>/* PLOTLY_LIBRARY */</script>
+</head>
+<body><header>
+<h1>Grasp inspection</h1>
+<div class="controls"><label for="attempt">Recorded attempt</label><select id="attempt"></select>
+<button id="focus">Focus object</button><button id="scene">Show scene</button>
+<label><input type="checkbox" id="candidates" checked> Show other candidates</label></div>
+<p id="status" aria-live="polite"></p>
+<p class="hint"><span class="blue">Blue: usable detected grasps</span> · <span class="green">Green: selected grasp</span> · Orange: target points · RGB axes: commanded wrist pose.<br>
+Drag to rotate, scroll to zoom, or click legend entries to hide them. Grippers are schematic; poses are captured before pickup, not measured final robot poses. Coordinates are metres.</p>
+</header><div id="plot"></div>
+<script>
+const attempts = /* ATTEMPT_DATA */;
+const select = document.getElementById('attempt');
+attempts.forEach((a,i)=>{const option=document.createElement('option');option.value=i;option.textContent=a.label;select.appendChild(option)});
+let focus=true;
+function draw(){
+ const a=attempts[Number(select.value)];
+ document.getElementById('status').textContent=a.detail;
+ const axes=['x','y','z'];const scene={aspectmode:'data',camera:{up:{x:0,y:0,z:1},eye:{x:-1.1,y:1.4,z:1.1}}};
+ axes.forEach((axis,i)=>{
+   scene[axis+'axis']={title:{text:axis.toUpperCase()+' (m)'},
+     ...(focus?{range:[a.center[i]-.22,a.center[i]+.22]}:{autorange:true})};
+ });
+ const traces=a.traces.map(t=>({...t,visible:t.name?.startsWith('Candidate')&&!document.getElementById('candidates').checked?'legendonly':true}));
+ Plotly.react('plot',traces,{scene,margin:{l:0,r:0,t:5,b:0},paper_bgcolor:'#f8fafc',legend:{font:{size:11}},uirevision:String(select.value)+'-'+focus},
+ {responsive:true,displaylogo:false,toImageButtonOptions:{filename:'grasp_attempt_'+select.value,format:'png'}});
+}
+select.addEventListener('change',draw);
+document.getElementById('candidates').addEventListener('change',draw);
+document.getElementById('focus').addEventListener('click',()=>{focus=true;draw()});
+document.getElementById('scene').addEventListener('click',()=>{focus=false;draw()});
+draw();
+</script></body></html>

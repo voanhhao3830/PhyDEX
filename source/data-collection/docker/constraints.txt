@@ -1,0 +1,10 @@
+# Keep the simulator ABI and cuRobo build compatible across pip invocations.
+numpy==1.26.0
+torch==2.7.0+cu126
+torchvision==0.22.0+cu126
+torchaudio==2.7.0+cu126
+# OpenCV 4.12+ requires NumPy 2 on Python 3.11.
+opencv-python==4.11.0.86
+opencv-python-headless==4.11.0.86
+# TorchCodec 0.3 is the decoder release for PyTorch 2.7.
+torchcodec==0.3.0

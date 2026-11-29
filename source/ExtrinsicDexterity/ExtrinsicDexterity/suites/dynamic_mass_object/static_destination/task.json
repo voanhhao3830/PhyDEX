@@ -1,0 +1,9 @@
+{
+  "name": "dynamic_mass_object/static_destination",
+  "object_family": "dynamic_mass_object",
+  "destination_type": "static_destination",
+  "registration_module": "dynamic_mass_object.static_destination.throw_compound.throw_compound_env_cfg",
+  "destination_count": 1,
+  "moving_target": false,
+  "object_selection": "dynamic articulated/payload asset"
+}

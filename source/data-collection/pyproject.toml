@@ -1,0 +1,32 @@
+[project]
+name = "extdex-data-collection"
+version = "0.1.0"
+description = "Autonomous data collection for ExtrinsicDexterity tasks."
+requires-python = ">=3.11"
+dependencies = [
+    # 0.3.2: the version this package's LeRobotDataset export code (recording/lerobot.py) was
+    # written and tested against. LeRobot's on-disk dataset schema has changed across versions.
+    "lerobot==0.3.2",
+    # isaacsim-kernel pins numpy==1.26.0. Installing lerobot after Isaac Sim without also pinning
+    # this would let pip pull numpy 2.x, whose C ABI change breaks OmniGraph attribute writes deep
+    # inside Replicator - surfacing as cameras failing to initialize with "Unable to write from
+    # unknown dtype, kind=f, size=0", nowhere near the real cause.
+    "numpy==1.26.0",
+    # 5.x hard-requires numpy>=2, which would drag numpy back up and break the above.
+    "opencv-python<5",
+    "pyyaml",
+]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project.optional-dependencies]
+autonomous = ["scipy>=1.11,<2", "h5py>=3.10,<4", "plotly>=5", "trimesh>=4,<5"]
+
+[tool.setuptools.packages.find]
+include = ["extdex_data_collection*"]
+
+[tool.setuptools.package-data]
+"extdex_data_collection.autonomous" = ["REFERENCE_LICENSE.txt"]
+"extdex_data_collection.autonomous.visualization" = ["grasp_viewer.html"]

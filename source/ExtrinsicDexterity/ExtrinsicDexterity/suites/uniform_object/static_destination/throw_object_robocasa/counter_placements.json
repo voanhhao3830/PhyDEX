@@ -1,0 +1,2152 @@
+[
+  {
+    "layout": 1,
+    "style": 1,
+    "prim": "counter_main_main_group/top_geometry_right",
+    "removed_prims": [
+      "stove_main_group",
+      "microwave_main_group",
+      "cab_main_main_group",
+      "cab_micro_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "knife_block_main_group",
+      "paper_towel_main_group"
+    ],
+    "stage_pos": [
+      5.14196830709274,
+      -2.73096169978412,
+      0.0
+    ],
+    "stage_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "surface_center": [
+      2.5828782919122744,
+      -3.254053049810474,
+      0.91
+    ],
+    "surface_size": [
+      1.7165874838829036,
+      0.6499999761581421,
+      0.02
+    ],
+    "surface_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "moved_prims": {
+      "counter_right_main_group": [
+        -0.7634914160939439,
+        0,
+        0
+      ],
+      "stack_4_main_group_base": [
+        -0.7634914160939439,
+        0,
+        0
+      ],
+      "stack_4_main_group_1": [
+        -0.7634914160939439,
+        0,
+        0
+      ],
+      "stack_4_main_group_2": [
+        -0.7634914160939439,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "layout": 1,
+    "style": 2,
+    "prim": "counter_main_main_group/top_geometry_right",
+    "removed_prims": [
+      "stove_main_group",
+      "microwave_main_group",
+      "cab_main_main_group",
+      "cab_micro_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "knife_block_main_group",
+      "paper_towel_main_group"
+    ],
+    "stage_pos": [
+      5.030145636846848,
+      -2.7688115854590585,
+      0.0
+    ],
+    "stage_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "surface_center": [
+      2.582878291912275,
+      -3.2540530498104734,
+      0.91
+    ],
+    "surface_size": [
+      1.9526969790458684,
+      0.6499999761581421,
+      0.02
+    ],
+    "surface_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "moved_prims": {
+      "counter_right_main_group": [
+        -0.7858788741509097,
+        0,
+        0
+      ],
+      "stack_4_main_group_base": [
+        -0.7858788741509097,
+        0,
+        0
+      ],
+      "stack_4_main_group_1": [
+        -0.7858788741509097,
+        0,
+        0
+      ],
+      "stack_4_main_group_2": [
+        -0.7858788741509097,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "layout": 1,
+    "style": 3,
+    "prim": "counter_main_main_group/top_geometry_right",
+    "removed_prims": [
+      "stove_main_group",
+      "microwave_main_group",
+      "cab_main_main_group",
+      "cab_micro_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "knife_block_main_group",
+      "paper_towel_main_group"
+    ],
+    "stage_pos": [
+      5.031164649673711,
+      -2.7684666686464547,
+      0.0
+    ],
+    "stage_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "surface_center": [
+      2.582878291912275,
+      -3.2540530498104734,
+      0.91
+    ],
+    "surface_size": [
+      1.9505453705787663,
+      0.6499999761581421,
+      0.02
+    ],
+    "surface_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "moved_prims": {
+      "counter_right_main_group": [
+        -0.7772666197953906,
+        0,
+        0
+      ],
+      "stack_4_main_group_base": [
+        -0.7772666197953906,
+        0,
+        0
+      ],
+      "stack_4_main_group_1": [
+        -0.7772666197953906,
+        0,
+        0
+      ],
+      "stack_4_main_group_2": [
+        -0.7772666197953906,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "layout": 1,
+    "style": 4,
+    "prim": "counter_main_main_group/top_geometry_right",
+    "removed_prims": [
+      "stove_main_group",
+      "microwave_main_group",
+      "cab_main_main_group",
+      "cab_micro_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "knife_block_main_group",
+      "paper_towel_main_group"
+    ],
+    "stage_pos": [
+      5.102985265392183,
+      -2.7441567314211115,
+      0.0
+    ],
+    "stage_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.2540530498104734,
+      0.91
+    ],
+    "surface_size": [
+      1.7988987565040584,
+      0.6499999761581421,
+      0.02
+    ],
+    "surface_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "moved_prims": {
+      "counter_right_main_group": [
+        -0.7558364324374538,
+        0,
+        0
+      ],
+      "stack_4_main_group_base": [
+        -0.7558364324374538,
+        0,
+        0
+      ],
+      "stack_4_main_group_1": [
+        -0.7558364324374538,
+        0,
+        0
+      ],
+      "stack_4_main_group_2": [
+        -0.7558364324374538,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "layout": 1,
+    "style": 5,
+    "prim": "counter_main_main_group/top_geometry_right",
+    "removed_prims": [
+      "stove_main_group",
+      "microwave_main_group",
+      "cab_main_main_group",
+      "cab_micro_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "knife_block_main_group",
+      "paper_towel_main_group"
+    ],
+    "stage_pos": [
+      5.14272016003835,
+      -2.730707211602313,
+      0.0
+    ],
+    "stage_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "surface_center": [
+      2.5828782919122744,
+      -3.2540530498104734,
+      0.91
+    ],
+    "surface_size": [
+      1.7149999737739559,
+      0.6499999761581421,
+      0.02
+    ],
+    "surface_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "moved_prims": {
+      "counter_right_main_group": [
+        -0.7479717872845453,
+        0,
+        0
+      ],
+      "stack_4_main_group_base": [
+        -0.7479717872845453,
+        0,
+        0
+      ],
+      "stack_4_main_group_1": [
+        -0.7479717872845453,
+        0,
+        0
+      ],
+      "stack_4_main_group_2": [
+        -0.7479717872845453,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "layout": 1,
+    "style": 6,
+    "prim": "counter_main_main_group/top_geometry_right",
+    "removed_prims": [
+      "stove_main_group",
+      "microwave_main_group",
+      "cab_main_main_group",
+      "cab_micro_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "knife_block_main_group",
+      "paper_towel_main_group"
+    ],
+    "stage_pos": [
+      5.0646069467449,
+      -2.757147075597313,
+      0.0
+    ],
+    "stage_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.2540530498104734,
+      0.91
+    ],
+    "surface_size": [
+      1.8799331784248348,
+      0.6499999761581421,
+      0.02
+    ],
+    "surface_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "moved_prims": {
+      "counter_right_main_group": [
+        -0.8102129228313797,
+        0,
+        0
+      ],
+      "stack_4_main_group_base": [
+        -0.8102129228313797,
+        0,
+        0
+      ],
+      "stack_4_main_group_1": [
+        -0.8102129228313797,
+        0,
+        0
+      ],
+      "stack_4_main_group_2": [
+        -0.8102129228313797,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "layout": 1,
+    "style": 7,
+    "prim": "counter_main_main_group/top_geometry_right",
+    "removed_prims": [
+      "stove_main_group",
+      "microwave_main_group",
+      "cab_main_main_group",
+      "cab_micro_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "knife_block_main_group",
+      "paper_towel_main_group"
+    ],
+    "stage_pos": [
+      5.099326439681195,
+      -2.7453951755984947,
+      0.0
+    ],
+    "stage_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "surface_center": [
+      2.5828782919122744,
+      -3.254053049810474,
+      0.91
+    ],
+    "surface_size": [
+      1.8066242337226863,
+      0.6499999761581421,
+      0.02
+    ],
+    "surface_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "moved_prims": {
+      "counter_right_main_group": [
+        -0.8191332014339765,
+        0,
+        0
+      ],
+      "stack_4_main_group_base": [
+        -0.8191332014339765,
+        0,
+        0
+      ],
+      "stack_4_main_group_1": [
+        -0.8191332014339765,
+        0,
+        0
+      ],
+      "stack_4_main_group_2": [
+        -0.8191332014339765,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "layout": 1,
+    "style": 8,
+    "prim": "counter_main_main_group/top_geometry_right",
+    "removed_prims": [
+      "stove_main_group",
+      "microwave_main_group",
+      "cab_main_main_group",
+      "cab_micro_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "knife_block_main_group",
+      "paper_towel_main_group"
+    ],
+    "stage_pos": [
+      5.074899885272136,
+      -2.7536631081186407,
+      0.0
+    ],
+    "stage_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "surface_center": [
+      2.5828782919122744,
+      -3.254053049810474,
+      0.91
+    ],
+    "surface_size": [
+      1.8582000136375423,
+      0.6499999761581421,
+      0.02
+    ],
+    "surface_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "moved_prims": {
+      "counter_right_main_group": [
+        -0.764662655368316,
+        0,
+        0
+      ],
+      "stack_4_main_group_base": [
+        -0.764662655368316,
+        0,
+        0
+      ],
+      "stack_4_main_group_1": [
+        -0.764662655368316,
+        0,
+        0
+      ],
+      "stack_4_main_group_2": [
+        -0.764662655368316,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "layout": 1,
+    "style": 9,
+    "prim": "counter_main_main_group/top_geometry_right",
+    "removed_prims": [
+      "stove_main_group",
+      "microwave_main_group",
+      "cab_main_main_group",
+      "cab_micro_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "knife_block_main_group",
+      "paper_towel_main_group"
+    ],
+    "stage_pos": [
+      5.128671061980329,
+      -2.735462568938735,
+      0.0
+    ],
+    "stage_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.254053049810474,
+      0.91
+    ],
+    "surface_size": [
+      1.7446641325950618,
+      0.6499999761581421,
+      0.02
+    ],
+    "surface_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "moved_prims": {
+      "counter_right_main_group": [
+        -0.7005493684930895,
+        0,
+        0
+      ],
+      "stack_4_main_group_base": [
+        -0.7005493684930895,
+        0,
+        0
+      ],
+      "stack_4_main_group_1": [
+        -0.7005493684930895,
+        0,
+        0
+      ],
+      "stack_4_main_group_2": [
+        -0.7005493684930895,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "layout": 1,
+    "style": 10,
+    "prim": "counter_main_main_group/top_geometry_right",
+    "removed_prims": [
+      "stove_main_group",
+      "microwave_main_group",
+      "cab_main_main_group",
+      "cab_micro_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "knife_block_main_group",
+      "paper_towel_main_group"
+    ],
+    "stage_pos": [
+      5.095832189425373,
+      -2.7465779140576254,
+      0.0
+    ],
+    "stage_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.254053049810474,
+      0.91
+    ],
+    "surface_size": [
+      1.8140022158622737,
+      0.6499999761581421,
+      0.02
+    ],
+    "surface_rot": [
+      0.16246495353456689,
+      0,
+      0,
+      -0.9867143147198235
+    ],
+    "moved_prims": {
+      "counter_right_main_group": [
+        -0.7423591152670199,
+        0,
+        0
+      ],
+      "stack_4_main_group_base": [
+        -0.7423591152670199,
+        0,
+        0
+      ],
+      "stack_4_main_group_1": [
+        -0.7423591152670199,
+        0,
+        0
+      ],
+      "stack_4_main_group_2": [
+        -0.7423591152670199,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "layout": 2,
+    "style": 1,
+    "prim": "island_island_group/top_geometry_back + side panels",
+    "removed_prims": [],
+    "stage_pos": [
+      -0.036461899999999936,
+      -0.1130800999999999,
+      0.0
+    ],
+    "stage_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "surface_center": [
+      2.7134454464103395,
+      -3.070535294355312,
+      0.91
+    ],
+    "surface_size": [
+      2.7461297628240144,
+      0.7809999930514708,
+      0.02
+    ],
+    "surface_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 2,
+    "style": 2,
+    "prim": "island_island_group/top_geometry_back + side panels",
+    "removed_prims": [],
+    "stage_pos": [
+      -0.036461899999999936,
+      -0.1130800999999999,
+      0.0
+    ],
+    "stage_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "surface_center": [
+      2.7134454464103395,
+      -3.07055717074345,
+      0.91
+    ],
+    "surface_size": [
+      2.7461297032193697,
+      0.7809999930542322,
+      0.02
+    ],
+    "surface_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 2,
+    "style": 3,
+    "prim": "island_island_group/top_geometry_back + side panels",
+    "removed_prims": [],
+    "stage_pos": [
+      -0.036461899999999936,
+      -0.1130800999999999,
+      0.0
+    ],
+    "stage_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "surface_center": [
+      2.7134454464103395,
+      -3.0705569713878216,
+      0.91
+    ],
+    "surface_size": [
+      2.7461297032193697,
+      0.7809999930569935,
+      0.02
+    ],
+    "surface_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 2,
+    "style": 4,
+    "prim": "island_island_group/top_geometry_back + side panels",
+    "removed_prims": [],
+    "stage_pos": [
+      -0.036461899999999936,
+      -0.1130800999999999,
+      0.0
+    ],
+    "stage_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "surface_center": [
+      2.7134454464103395,
+      -3.070542920787429,
+      0.91
+    ],
+    "surface_size": [
+      2.7461297032193697,
+      0.7809999930514708,
+      0.02
+    ],
+    "surface_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 2,
+    "style": 5,
+    "prim": "island_island_group/top_geometry_back + side panels",
+    "removed_prims": [],
+    "stage_pos": [
+      -0.036461899999999936,
+      -0.1130800999999999,
+      0.0
+    ],
+    "stage_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "surface_center": [
+      2.7134454464103395,
+      -3.0521383972491187,
+      0.91
+    ],
+    "surface_size": [
+      2.7461297032193697,
+      0.817793493081314,
+      0.02
+    ],
+    "surface_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 2,
+    "style": 6,
+    "prim": "island_island_group/top_geometry_back + side panels",
+    "removed_prims": [],
+    "stage_pos": [
+      -0.036461899999999936,
+      -0.1130800999999999,
+      0.0
+    ],
+    "stage_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "surface_center": [
+      2.7134454464103395,
+      -3.070550428913364,
+      0.91
+    ],
+    "surface_size": [
+      2.7461297032193697,
+      0.7809999930597549,
+      0.02
+    ],
+    "surface_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 2,
+    "style": 7,
+    "prim": "island_island_group/top_geometry_back + side panels",
+    "removed_prims": [],
+    "stage_pos": [
+      -0.036461899999999936,
+      -0.1130800999999999,
+      0.0
+    ],
+    "stage_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "surface_center": [
+      2.7134454464103395,
+      -3.0705436365833862,
+      0.91
+    ],
+    "surface_size": [
+      2.7461297628240144,
+      0.7809999930514704,
+      0.02
+    ],
+    "surface_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 2,
+    "style": 8,
+    "prim": "island_island_group/top_geometry_back + side panels",
+    "removed_prims": [],
+    "stage_pos": [
+      -0.036461899999999936,
+      -0.1130800999999999,
+      0.0
+    ],
+    "stage_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "surface_center": [
+      2.7134454464103395,
+      -3.04054841419569,
+      0.91
+    ],
+    "surface_size": [
+      2.7461297032193697,
+      0.8409999951836387,
+      0.02
+    ],
+    "surface_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 2,
+    "style": 9,
+    "prim": "island_island_group/top_geometry_back + side panels",
+    "removed_prims": [],
+    "stage_pos": [
+      -0.036461899999999936,
+      -0.1130800999999999,
+      0.0
+    ],
+    "stage_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "surface_center": [
+      2.7134454464103395,
+      -3.0705378957520786,
+      0.91
+    ],
+    "surface_size": [
+      2.7461297032193697,
+      0.7809999930569935,
+      0.02
+    ],
+    "surface_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 2,
+    "style": 10,
+    "prim": "island_island_group/top_geometry_back + side panels",
+    "removed_prims": [],
+    "stage_pos": [
+      -0.036461899999999936,
+      -0.1130800999999999,
+      0.0
+    ],
+    "stage_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "surface_center": [
+      2.7134454464103395,
+      -3.0705443201785356,
+      0.91
+    ],
+    "surface_size": [
+      2.7461297628240144,
+      0.7809999930542317,
+      0.02
+    ],
+    "surface_rot": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 3,
+    "style": 1,
+    "prim": "counter_2_right_group/top_geometry",
+    "removed_prims": [
+      "cab_2_right_group",
+      "shelves_right_group",
+      "toaster_right_group",
+      "coffee_machine_right_group",
+      "cab_3_right_group"
+    ],
+    "stage_pos": [
+      3.6374987871731483,
+      2.2496005634489062,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.582878291912275,
+      -3.254053049810474,
+      0.91
+    ],
+    "surface_size": [
+      0.6500062206026094,
+      1.7000024352554775,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 3,
+    "style": 2,
+    "prim": "counter_2_right_group/top_geometry",
+    "removed_prims": [
+      "cab_2_right_group",
+      "shelves_right_group",
+      "toaster_right_group",
+      "coffee_machine_right_group",
+      "cab_3_right_group"
+    ],
+    "stage_pos": [
+      3.658704443902372,
+      2.2567781954354844,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.582878291912275,
+      -3.254053049810474,
+      0.91
+    ],
+    "surface_size": [
+      0.6500062206026076,
+      1.7000024352554775,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 3,
+    "style": 3,
+    "prim": "counter_2_right_group/top_geometry",
+    "removed_prims": [
+      "cab_2_right_group",
+      "shelves_right_group",
+      "toaster_right_group",
+      "coffee_machine_right_group",
+      "cab_3_right_group"
+    ],
+    "stage_pos": [
+      3.6505468179198592,
+      2.254017024775492,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.254053049810473,
+      0.91
+    ],
+    "surface_size": [
+      0.6500062206026094,
+      1.7000024352554775,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 3,
+    "style": 4,
+    "prim": "counter_2_right_group/top_geometry",
+    "removed_prims": [
+      "cab_2_right_group",
+      "shelves_right_group",
+      "toaster_right_group",
+      "coffee_machine_right_group",
+      "cab_3_right_group"
+    ],
+    "stage_pos": [
+      3.6302478989626925,
+      2.247146302879899,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.582878291912275,
+      -3.254053049810473,
+      0.91
+    ],
+    "surface_size": [
+      0.6500062206026094,
+      1.7000024352554775,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 3,
+    "style": 5,
+    "prim": "counter_2_right_group/top_geometry",
+    "removed_prims": [
+      "cab_2_right_group",
+      "shelves_right_group",
+      "toaster_right_group",
+      "coffee_machine_right_group",
+      "cab_3_right_group"
+    ],
+    "stage_pos": [
+      3.6227984169810687,
+      2.2446248228409873,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.582878291912275,
+      -3.254053049810473,
+      0.91
+    ],
+    "surface_size": [
+      0.6500062206026094,
+      1.7000024352554775,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 3,
+    "style": 6,
+    "prim": "counter_2_right_group/top_geometry",
+    "removed_prims": [
+      "cab_2_right_group",
+      "shelves_right_group",
+      "toaster_right_group",
+      "coffee_machine_right_group",
+      "cab_3_right_group"
+    ],
+    "stage_pos": [
+      3.681753933569186,
+      2.2645799228905377,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.254053049810474,
+      0.91
+    ],
+    "surface_size": [
+      0.6500062206026094,
+      1.7000024352554775,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 3,
+    "style": 7,
+    "prim": "counter_2_right_group/top_geometry",
+    "removed_prims": [
+      "cab_2_right_group",
+      "shelves_right_group",
+      "toaster_right_group",
+      "coffee_machine_right_group",
+      "cab_3_right_group"
+    ],
+    "stage_pos": [
+      3.690203323647075,
+      2.26743984905385,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.254053049810474,
+      0.91
+    ],
+    "surface_size": [
+      0.6500062206026076,
+      1.7000024352554775,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 3,
+    "style": 8,
+    "prim": "counter_2_right_group/top_geometry",
+    "removed_prims": [
+      "cab_2_right_group",
+      "shelves_right_group",
+      "toaster_right_group",
+      "coffee_machine_right_group",
+      "cab_3_right_group"
+    ],
+    "stage_pos": [
+      3.6386081984308674,
+      2.249976073900263,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.254053049810473,
+      0.91
+    ],
+    "surface_size": [
+      0.6500062206026094,
+      1.7000024352554775,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 3,
+    "style": 9,
+    "prim": "counter_2_right_group/top_geometry",
+    "removed_prims": [
+      "cab_2_right_group",
+      "shelves_right_group",
+      "toaster_right_group",
+      "coffee_machine_right_group",
+      "cab_3_right_group"
+    ],
+    "stage_pos": [
+      3.5778793586582234,
+      2.229420744328263,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.5828782919122744,
+      -3.254053049810474,
+      0.91
+    ],
+    "surface_size": [
+      0.6500062206026094,
+      1.7000024352554775,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 3,
+    "style": 10,
+    "prim": "counter_2_right_group/top_geometry",
+    "removed_prims": [
+      "cab_2_right_group",
+      "shelves_right_group",
+      "toaster_right_group",
+      "coffee_machine_right_group",
+      "cab_3_right_group"
+    ],
+    "stage_pos": [
+      3.61748202975057,
+      2.2428253468084405,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.582878291912275,
+      -3.254053049810474,
+      0.91
+    ],
+    "surface_size": [
+      0.6500062206026076,
+      1.7000024352554775,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 5,
+    "style": 1,
+    "prim": "counter_right_main_group/top_geometry",
+    "removed_prims": [
+      "cab_2_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "toaster_oven_main_group"
+    ],
+    "stage_pos": [
+      5.22593698924752,
+      0.6757872576979076,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.5828782919122744,
+      -3.2540530498104734,
+      0.91
+    ],
+    "surface_size": [
+      0.6500073225639644,
+      2.000002387569738,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 5,
+    "style": 2,
+    "prim": "counter_right_main_group/top_geometry",
+    "removed_prims": [
+      "cab_2_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "toaster_oven_main_group"
+    ],
+    "stage_pos": [
+      5.247142645976743,
+      0.6829648896844849,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.254053049810474,
+      0.91
+    ],
+    "surface_size": [
+      0.6500073225639644,
+      2.000002387569738,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 5,
+    "style": 3,
+    "prim": "counter_right_main_group/top_geometry",
+    "removed_prims": [
+      "cab_2_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "toaster_oven_main_group"
+    ],
+    "stage_pos": [
+      5.2389850199942325,
+      0.6802037190244921,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.5828782919122752,
+      -3.254053049810474,
+      0.91
+    ],
+    "surface_size": [
+      0.6500073225639644,
+      2.0000023875697375,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 5,
+    "style": 4,
+    "prim": "counter_right_main_group/top_geometry",
+    "removed_prims": [
+      "cab_2_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "toaster_oven_main_group"
+    ],
+    "stage_pos": [
+      5.218686101037064,
+      0.6733329971288988,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.582878291912275,
+      -3.254053049810473,
+      0.91
+    ],
+    "surface_size": [
+      0.6500073225639644,
+      2.000002387569738,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 5,
+    "style": 5,
+    "prim": "counter_right_main_group/top_geometry",
+    "removed_prims": [
+      "cab_2_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "toaster_oven_main_group"
+    ],
+    "stage_pos": [
+      5.21123661905544,
+      0.6708115170899878,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.582878291912275,
+      -3.254053049810473,
+      0.91
+    ],
+    "surface_size": [
+      0.6500073225639644,
+      2.000002387569738,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 5,
+    "style": 6,
+    "prim": "counter_right_main_group/top_geometry",
+    "removed_prims": [
+      "cab_2_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "toaster_oven_main_group"
+    ],
+    "stage_pos": [
+      5.270192135643557,
+      0.6907666171395377,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.2540530498104734,
+      0.91
+    ],
+    "surface_size": [
+      0.6500073225639644,
+      2.000002387569738,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 5,
+    "style": 7,
+    "prim": "counter_right_main_group/top_geometry",
+    "removed_prims": [
+      "cab_2_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "toaster_oven_main_group"
+    ],
+    "stage_pos": [
+      5.278641525721448,
+      0.6936265433028508,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.582878291912275,
+      -3.2540530498104734,
+      0.91
+    ],
+    "surface_size": [
+      0.6500073225639644,
+      2.0000023875697375,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 5,
+    "style": 8,
+    "prim": "counter_right_main_group/top_geometry",
+    "removed_prims": [
+      "cab_2_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "toaster_oven_main_group"
+    ],
+    "stage_pos": [
+      5.227046400505239,
+      0.6761627681492626,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.2540530498104734,
+      0.91
+    ],
+    "surface_size": [
+      0.6500073225639644,
+      2.000002387569738,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 5,
+    "style": 9,
+    "prim": "counter_right_main_group/top_geometry",
+    "removed_prims": [
+      "cab_2_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "toaster_oven_main_group"
+    ],
+    "stage_pos": [
+      5.166317560732595,
+      0.6556074385772637,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.582878291912275,
+      -3.254053049810473,
+      0.91
+    ],
+    "surface_size": [
+      0.6500073225639644,
+      2.000002387569738,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 5,
+    "style": 10,
+    "prim": "counter_right_main_group/top_geometry",
+    "removed_prims": [
+      "cab_2_main_group",
+      "cab_3_main_group",
+      "toaster_main_group",
+      "toaster_oven_main_group"
+    ],
+    "stage_pos": [
+      5.205920231824941,
+      0.6690120410574405,
+      0.0
+    ],
+    "stage_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "surface_center": [
+      2.5828782919122744,
+      -3.254053049810474,
+      0.91
+    ],
+    "surface_size": [
+      0.6500073225639644,
+      2.0000023875697375,
+      0.02
+    ],
+    "surface_rot": [
+      0.8125924533816741,
+      0,
+      0,
+      -0.5828323126827749
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 6,
+    "style": 1,
+    "prim": "counter_1_left_group/top_geometry",
+    "removed_prims": [
+      "cab_1_left_group",
+      "shelves_left_group",
+      "coffee_machine_left_group"
+    ],
+    "stage_pos": [
+      0.6979360014417086,
+      -4.235180156194786,
+      0.0
+    ],
+    "stage_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.254053049810473,
+      0.91
+    ],
+    "surface_size": [
+      0.6500102611278722,
+      2.800002339880625,
+      0.02
+    ],
+    "surface_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 6,
+    "style": 2,
+    "prim": "counter_1_left_group/top_geometry",
+    "removed_prims": [
+      "cab_1_left_group",
+      "shelves_left_group",
+      "coffee_machine_left_group"
+    ],
+    "stage_pos": [
+      0.6979360014417086,
+      -4.235180156194786,
+      0.0
+    ],
+    "stage_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.254053049810473,
+      0.91
+    ],
+    "surface_size": [
+      0.6500102611278722,
+      2.800002339880625,
+      0.02
+    ],
+    "surface_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 6,
+    "style": 3,
+    "prim": "counter_1_left_group/top_geometry",
+    "removed_prims": [
+      "cab_1_left_group",
+      "shelves_left_group",
+      "coffee_machine_left_group"
+    ],
+    "stage_pos": [
+      0.6979360014417086,
+      -4.235180156194786,
+      0.0
+    ],
+    "stage_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.254053049810473,
+      0.91
+    ],
+    "surface_size": [
+      0.6500102611278722,
+      2.800002339880625,
+      0.02
+    ],
+    "surface_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 6,
+    "style": 4,
+    "prim": "counter_1_left_group/top_geometry",
+    "removed_prims": [
+      "cab_1_left_group",
+      "shelves_left_group",
+      "coffee_machine_left_group"
+    ],
+    "stage_pos": [
+      0.6979360014417086,
+      -4.235180156194786,
+      0.0
+    ],
+    "stage_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.254053049810473,
+      0.91
+    ],
+    "surface_size": [
+      0.6500102611278722,
+      2.800002339880625,
+      0.02
+    ],
+    "surface_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 6,
+    "style": 5,
+    "prim": "counter_1_left_group/top_geometry",
+    "removed_prims": [
+      "cab_1_left_group",
+      "shelves_left_group",
+      "coffee_machine_left_group"
+    ],
+    "stage_pos": [
+      0.6979360014417086,
+      -4.235180156194786,
+      0.0
+    ],
+    "stage_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.254053049810473,
+      0.91
+    ],
+    "surface_size": [
+      0.6500102611278722,
+      2.800002339880625,
+      0.02
+    ],
+    "surface_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 6,
+    "style": 6,
+    "prim": "counter_1_left_group/top_geometry",
+    "removed_prims": [
+      "cab_1_left_group",
+      "shelves_left_group",
+      "coffee_machine_left_group"
+    ],
+    "stage_pos": [
+      0.6979360014417086,
+      -4.235180156194786,
+      0.0
+    ],
+    "stage_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.254053049810473,
+      0.91
+    ],
+    "surface_size": [
+      0.6500102611278722,
+      2.800002339880625,
+      0.02
+    ],
+    "surface_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 6,
+    "style": 7,
+    "prim": "counter_1_left_group/top_geometry",
+    "removed_prims": [
+      "cab_1_left_group",
+      "shelves_left_group",
+      "coffee_machine_left_group"
+    ],
+    "stage_pos": [
+      0.6979360014417086,
+      -4.235180156194786,
+      0.0
+    ],
+    "stage_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.254053049810473,
+      0.91
+    ],
+    "surface_size": [
+      0.6500102611278722,
+      2.800002339880625,
+      0.02
+    ],
+    "surface_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 6,
+    "style": 8,
+    "prim": "counter_1_left_group/top_geometry",
+    "removed_prims": [
+      "cab_1_left_group",
+      "shelves_left_group",
+      "coffee_machine_left_group"
+    ],
+    "stage_pos": [
+      0.6979360014417086,
+      -4.235180156194786,
+      0.0
+    ],
+    "stage_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.254053049810473,
+      0.91
+    ],
+    "surface_size": [
+      0.6500102611278722,
+      2.800002339880625,
+      0.02
+    ],
+    "surface_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 6,
+    "style": 9,
+    "prim": "counter_1_left_group/top_geometry",
+    "removed_prims": [
+      "cab_1_left_group",
+      "shelves_left_group",
+      "coffee_machine_left_group"
+    ],
+    "stage_pos": [
+      0.6979360014417086,
+      -4.235180156194786,
+      0.0
+    ],
+    "stage_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.254053049810473,
+      0.91
+    ],
+    "surface_size": [
+      0.6500102611278722,
+      2.800002339880625,
+      0.02
+    ],
+    "surface_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "moved_prims": {}
+  },
+  {
+    "layout": 6,
+    "style": 10,
+    "prim": "counter_1_left_group/top_geometry",
+    "removed_prims": [
+      "cab_1_left_group",
+      "shelves_left_group",
+      "coffee_machine_left_group"
+    ],
+    "stage_pos": [
+      0.6979360014417086,
+      -4.235180156194786,
+      0.0
+    ],
+    "stage_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "surface_center": [
+      2.582878291912274,
+      -3.254053049810473,
+      0.91
+    ],
+    "surface_size": [
+      0.6500102611278722,
+      2.800002339880625,
+      0.02
+    ],
+    "surface_rot": [
+      -0.5828323126827747,
+      0,
+      0,
+      -0.8125924533816742
+    ],
+    "moved_prims": {}
+  }
+]

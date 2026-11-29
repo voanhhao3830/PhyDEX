@@ -1,0 +1,9 @@
+{
+  "name": "irregular_object/dynamic_destination",
+  "object_family": "irregular_object",
+  "destination_type": "dynamic_destination",
+  "registration_module": "uniform_object.dynamic_destination.throw_moving_target.throw_moving_target_env_cfg",
+  "destination_count": 1,
+  "moving_target": true,
+  "object_selection": "irregular_object catalog assets"
+}

@@ -1,0 +1,12 @@
+{
+  "version": "rigid_robot_camera_lighting_v1",
+  "overrides": {
+    "robot_state_randomization": true,
+    "robot_joint_position_range_rad": 0.09,
+    "camera_randomization": true,
+    "camera_position_range_m": 0.05,
+    "camera_fov_range_deg": 5.0,
+    "lighting_randomization": true,
+    "light_intensity_scale_range": [0.5, 1.5]
+  }
+}

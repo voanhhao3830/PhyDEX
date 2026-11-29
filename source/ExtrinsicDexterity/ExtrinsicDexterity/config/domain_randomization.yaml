@@ -1,0 +1,73 @@
+# Domain randomization for every ExtDex-* task.
+#
+# This file is read once, when the first environment is created. Point
+# $EXTRINSIC_DEXTERITY_DR_CONFIG at another file to use a different one.
+#
+# Set the top-level `enabled` to false to switch all randomization off, or turn off any single
+# group with its own `enabled` flag. Everything below is applied on reset.
+
+enabled: true
+
+# Fixed scene cameras: nudged from their configured pose, and their field of view widened or
+# narrowed. Wrist cameras are left alone - they are bolted to a link, and moving them would mean
+# claiming the robot was built differently.
+camera:
+  enabled: true
+  # +/- metres on each of x, y, z, from the pose the scene variant specifies
+  position_range_m: 0.05
+  # +/- degrees of horizontal field of view, applied by adjusting focal length
+  fov_range_deg: 5.0
+
+# Every light in the scene, scaled relative to its configured intensity.
+light:
+  enabled: true
+  # multiplied by each light's own intensity, so a scene lit dimly stays relatively dim
+  intensity_scale_range: [0.5, 1.5]
+
+# The task's manipulable objects - every rigid body the task adds to the scene, whatever it calls
+# them. Overrides the per-scene jitter the scene variant sets.
+#
+# NOTE: these ranges are offsets from the object's authored pose, and nothing checks that the
+# object stays on the surface it rests on. 0.10 m has been verified to keep the lift-book target
+# on the Thorlabs table top in the Robocasa-8-8 scene; a larger range, or a scene with a smaller
+# table, needs re-checking or the object will spawn in mid-air and drop.
+target_object:
+  enabled: true
+  # +/- metres on x and y. z is left alone so the object keeps resting on its surface.
+  position_range_m: 0.10
+  # +/- degrees about the vertical axis
+  yaw_range_deg: 180.0
+  # Uniform multiplier of each object's authored mass; inertia uses the same scale.
+  # Resets always start from authored values, and retries restore the sampled values.
+  mass_mode: scale
+  mass_scale_range: [0.5, 2.0]
+  # Legacy absolute mode uses this range instead (only when mass_mode: absolute).
+  mass_range_kg: [0.01, 0.25]
+  # Fixed-reset collection opts in separately with object_mass_randomization: true;
+  # it uses mass_scale_range without enabling general scene/robot randomization.
+  # +/- metres on the centre of mass, as an offset from the authored value, per axis. Keep
+  # this well inside the object's half-extents: a centre of mass outside the body is
+  # physically meaningless and makes the grasp model wrong rather than merely varied.
+  # In fixed mode, set to 0 to leave the centre of mass alone.
+  com_range_m: 0.005
+  # geometry: uniform +/- min(15% of each full collision dimension, 15 mm,
+  # 80% of nominal COM clearance to the nearest bounding face). Resampled on reset.
+  # The collector has its own explicit com_mode; changing this does not alter a running batch.
+  com_mode: fixed
+  com_size_fraction: 0.15
+  com_max_offset_m: 0.015
+  # Object contact friction only; robot/gripper and static fixtures are excluded.
+  # One scale per object/reset multiplies its authored static AND dynamic friction.
+  # Restitution is preserved. 64 scale buckets bound material creation in PhysX.
+  friction_enabled: false
+  friction_scale_range: [0.8, 1.2]
+  # Fixed-reset throwing collection opts in separately with
+  # object_friction_randomization: true, using this same scale range.
+
+# The robot's starting configuration, as an offset from its default joint positions.
+robot:
+  enabled: true
+  # +/- radians on each joint
+  joint_position_range_rad: 0.09
+  # +/- radians per second on each joint
+  joint_velocity_range_rad_s: 0.0

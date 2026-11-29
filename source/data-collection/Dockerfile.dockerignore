@@ -1,0 +1,20 @@
+# Paths are relative to the repository root (the build context).
+**/.git
+**/.agents
+**/.codex
+**/.aws
+**/.env
+**/.env.*
+**/.local
+**/.venv
+**/__pycache__
+**/*.pyc
+**/*.egg-info
+**/.pytest_cache
+**/.ruff_cache
+**/datasets
+**/ckpts
+**/logs
+**/outputs
+**/wandb
+**/isaaclab.sh

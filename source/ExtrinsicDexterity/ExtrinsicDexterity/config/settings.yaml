@@ -1,0 +1,39 @@
+cameras:
+  resolution: [256, 256]          # width, height. Small keeps recording at interactive rates.
+  data_types: ["rgb"]             # add "distance_to_image_plane" only if depth is recorded;
+                                  # it is a second render pass per camera per frame.
+  update_period: 0.05             # seconds; 20 Hz, independent of the physics rate
+
+  scene:                          # fixed cameras looking at the workspace
+    focal_length: 24.0            # mm; wide-ish, suits a whole workspace
+    clipping_range: [0.05, 20.0]
+
+  wrist:                          # camera riding on the end-effector
+    focal_length: 16.0            # wide, to keep the workspace in frame up close
+    clipping_range: [0.01, 5.0]
+    offset_pos: [0.0, 0.0, 0.05]       # MEASURED clear of everything on the wrist. In this
+                                        # frame the tool axis is +Z and +Y is world up. The hand,
+                                        # its D415 bracket and the D415 body all live inside
+                                        # x -0.087..0.039, y -0.086..0.043, z -0.003..0.104, so
+                                        # y=+0.12 stands 77 mm above the lot. Three earlier
+                                        # offsets each landed inside that block - one in the
+                                        # coupler, one under the table, one on the bracket - and
+                                        # every one rendered plain white.
+    offset_rot: [0.0, 0.0, 0.9239, 0.3827]  # OpenGL convention, computed rather than guessed:
+                                        # the look-at basis from the mount point to the TCP at
+                                        # (0, 0, 0.14), converted with the branch-safe matrix-to-
+                                        # quaternion, then checked by rotating the -Z axis back
+                                        # and confirming it hits the TCP (error 4e-16). Puts the
+                                        # TCP dead centre and both gel pads 11-16 deg off-axis,
+                                        # inside the 60 deg field.
+
+robot:
+  tcp_offset: [0.0, 0.0, 0.14]    # wrist_3_link to the 2F-85 pad mid-face, along the tool axis.
+                                  # MEASURED on the UW-Lab UR5e asset: the *_inner_finger bodies
+                                  # span z 0.1080-0.1665 m in the wrist_3_link frame. Every stored
+                                  # pose is expressed here, so demos recorded against the previous
+                                  # 0.12 (a UR10e estimate) are not comparable.
+
+controller:
+  ik_method: dls                  # damped least squares. "pinv"/"svd"/"trans" also exist; dls is
+                                  # the one that stays stable near singular arm configurations.

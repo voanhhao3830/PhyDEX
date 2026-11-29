@@ -1,0 +1,8 @@
+# This package's checked-in tests override the repository's broad tests/ ignore.
+!tests/
+!tests/autonomous/
+!tests/autonomous/*.py
+
+# Local model SDKs, checkpoints, and machine-specific license files.
+.local/
+ckpts/

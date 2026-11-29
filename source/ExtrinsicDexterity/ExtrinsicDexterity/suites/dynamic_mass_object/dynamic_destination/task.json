@@ -1,0 +1,9 @@
+{
+  "name": "dynamic_mass_object/dynamic_destination",
+  "object_family": "dynamic_mass_object",
+  "destination_type": "dynamic_destination",
+  "registration_module": "uniform_object.dynamic_destination.throw_moving_target.compound_env_cfg",
+  "destination_count": 1,
+  "moving_target": true,
+  "object_selection": "dynamic articulated/payload asset"
+}
