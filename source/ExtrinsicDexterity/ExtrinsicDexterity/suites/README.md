@@ -25,5 +25,3 @@ Experimental helpers remain available but are not automatically registered.
 Existing `ExtDex-Inertial-*` Gym IDs are deliberately retained to read existing
 scene files and collection configurations. They are compatibility identifiers,
 not the public folder taxonomy. Physics parameters and randomization are unchanged.
-The unrelated legacy suites are archived outside the installed source package
-in `archive/legacy_suites/` at the release root.
